@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Cite the reviewed paper as well as this check."
+title: "Second Derivation review of 2112.04510v3"
+version: 0.1.0-rc2
+authors:
+  - name: Second Derivation
+url: https://github.com/secondderivation/check-arxiv-2112-04510
+references:
+  - type: article
+    title: "A Comprehensive Measurement of the Local Value of the Hubble Constant with 1 km/s/Mpc Uncertainty from the Hubble Space Telescope and the SH0ES Team"
+    authors:
+      - name: "A. G. Riess et al."
+    doi: 10.3847/2041-8213/ac5c5b
+    url: https://arxiv.org/abs/2112.04510v3

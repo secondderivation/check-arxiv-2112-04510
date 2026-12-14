@@ -1,0 +1,68 @@
+{
+  "paper": "2112.04510v3",
+  "doi": "10.3847/2041-8213/ac5c5b",
+  "checked": "2026-12-08T08:44:31+00:00",
+  "paper_files": [
+    {
+      "name": "2112.04510v3.pdf",
+      "url": "https://arxiv.org/pdf/2112.04510v3",
+      "sha256": "572e5d2c0f32bf6e80a118eec13ed0107e1e2830f9ebe90b5bc4e9d1b7fa5df1"
+    },
+    {
+      "name": "2112.04510v3-src.tar.gz",
+      "url": "https://arxiv.org/src/2112.04510v3",
+      "sha256": "b61890b0f2528934502eb62045964d019553e7543c82238c95eb4bdbcdff4019"
+    }
+  ],
+  "data_and_software": [
+    {
+      "name": "README.md",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/1faa539df3799929ee1a17122f769c1ee3bf6c11/SH0ES_Data/README.md",
+      "sha256": "1b045c656a406c0cfcf6b510c2f56032832cc2c4f71a70b64d5af797c99ec872"
+    },
+    {
+      "name": "allc_shoes_ceph_topantheonwt6.0_112221.fits",
+      "url": "https://media.githubusercontent.com/media/PantheonPlusSH0ES/DataRelease/1faa539df3799929ee1a17122f769c1ee3bf6c11/SH0ES_Data/allc_shoes_ceph_topantheonwt6.0_112221.fits",
+      "sha256": "a42778672d25df7a559bd2949b1e412b99b2e35dd9a36895f6b38828be019172"
+    },
+    {
+      "name": "alll_shoes_ceph_topantheonwt6.0_112221.fits",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/1faa539df3799929ee1a17122f769c1ee3bf6c11/SH0ES_Data/alll_shoes_ceph_topantheonwt6.0_112221.fits",
+      "sha256": "9a2ce872dd20ed4fdf5005ce62a805d3eefbbb0b20b0c614013e7c0094009db8"
+    },
+    {
+      "name": "ally_shoes_ceph_topantheonwt6.0_112221.fits",
+      "url": "https://raw.githubusercontent.com/PantheonPlusSH0ES/DataRelease/1faa539df3799929ee1a17122f769c1ee3bf6c11/SH0ES_Data/ally_shoes_ceph_topantheonwt6.0_112221.fits",
+      "sha256": "10bb034ca3fff53f6625c9fe47ebd054b37ef45d1140af1c766831cfa6871433"
+    }
+  ],
+  "plans": [
+    {
+      "file": "PROTOCOL.md",
+      "revision": "ec4279ef7ac7a2512b4d2d12eb1d1cea140f407a",
+      "sha256": "9e01c257ff77d7b2919ee328388e61802aa19af594b0c00a98ffc71019af7116",
+      "date": "2026-12-08T11:43:07+00:00"
+    }
+  ],
+  "original_routines": {
+    "file": "shoes_gls.py",
+    "revision": "ec4279ef7ac7a2512b4d2d12eb1d1cea140f407a",
+    "sha256": "32ab8bb03cff01dd5d43cfc3f010ef7f7faae5186db1db31a6b131b0cf43140a",
+    "date": "2026-12-08T11:43:07+00:00"
+  },
+  "summary_sources": [
+    {
+      "file": "c1.json",
+      "revision": "dd83e626349cad44c3157ab92e96245283101b3a",
+      "sha256": "fd1c83d37a52bcbe26fb2938ebad5915384facd4d8cda22eef6916fc04dec8a3",
+      "date": "2026-12-08T12:57:55+00:00"
+    },
+    {
+      "file": "c2.json",
+      "revision": "dd83e626349cad44c3157ab92e96245283101b3a",
+      "sha256": "2d1b8f24ff94f0fa07c05c1b99c863d97add0a44daa263e0414f8bfe56a581de",
+      "date": "2026-12-08T12:57:55+00:00"
+    }
+  ],
+  "values_sha256": "003d4c5770189cf279e423eeb7d6093cd71ff6b0b6a88e112458e866920901d3"
+}
